@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wiseman Daily Academy — Real Estate, MahaRERA &amp; Communication Hub</title>
+  <meta name="description" content="Prince Mukesh Kumar Yadav's interactive daily learning academy: MahaRERA quiz, flashcards, Navi Mumbai deal &amp; loan analyzer, cash flow waterfall, sales scripts, voice gym, and 30-day launch tracker." />
+  <meta name="theme-color" content="#17110C" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='4' fill='%2317110C'/%3E%3Crect x='2' y='2' width='32' height='32' rx='2' fill='none' stroke='%23D6B46E' stroke-width='1.5'/%3E%3Cpath d='M8 11L13.2 25L18 14.5L22.8 25L28 11' fill='none' stroke='%23F6F0E6' stroke-width='2' stroke-linecap='square'/%3E%3Cline x1='11' y1='29' x2='25' y2='29' stroke='%23D6B46E' stroke-width='1.4'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header site-header--dark">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Back to Wiseman Portfolio">
+        <svg class="brand-mark" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="34" height="34" rx="2" stroke="#D6B46E" stroke-width="1.5"/>
+          <path d="M8 11L13.2 25L18 14.5L22.8 25L28 11" stroke="#F6F0E6" stroke-width="1.9" stroke-linecap="square" stroke-linejoin="miter"/>
+          <line x1="11" y1="29" x2="25" y2="29" stroke="#D6B46E" stroke-width="1.2"/>
+        </svg>
+        <span>Wiseman</span>
+      </a>
+
+      <nav aria-label="Academy links">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">&larr; Portfolio</a></li>
+          <li><a href="playbook.html" class="nav-link">MREA Playbook</a></li>
+          <li><a href="learn.html" class="nav-link" aria-current="page">Daily Academy</a></li>
+        </ul>
+      </nav>
+
+      <a href="playbook.html#yash" class="btn btn-brass header-cta">Art. 36A Calc</a>
+
+      <button type="button" class="menu-btn" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="17" x2="20" y2="17"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="index.html">&larr; Back to Portfolio</a></li>
+      <li><a href="playbook.html">MREA &amp; Yash Playbook</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Title Band -->
+  <section class="playbook-hero">
+    <div class="container playbook-hero-inner">
+      <div>
+        <span class="eyebrow eyebrow--light">Daily Mastery Hub &middot; Saves Progress Automatically</span>
+        <h1>Wiseman Real Estate &amp; MahaRERA Academy</h1>
+        <p>Built straight from your 29-page MahaRERA Handbook &amp; study notes &mdash; interactive deal math, cash flow charts, Navi Mumbai field guides, scripts, voice gym, exam quiz &amp; flashcards.</p>
+      </div>
+      <a href="playbook.html" class="btn btn-outline-light no-print">Open MREA Playbook &rarr;</a>
+    </div>
+  </section>
+
+  <!-- Sticky Module Tabs -->
+  <div class="playbook-tabs-bar no-print">
+    <div class="container">
+      <div class="tab-strip" role="tablist" aria-label="Academy modules">
+        <button type="button" role="tab" aria-selected="true" data-tab="today" class="pb-tab active">1. Today &amp; Tracker</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="deallab" class="pb-tab">2. Deal &amp; Loan Lab</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="concepts" class="pb-tab">3. Guides &amp; Micro-Markets</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="scripts" class="pb-tab">4. Scripts &amp; Voice Gym</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="quiz" class="pb-tab">5. MahaRERA Quiz (20)</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="flashcards" class="pb-tab">6. Flashcards (24)</button>
+      </div>
+    </div>
+  </div>
+
+  <main class="playbook-main">
+    <div class="container">
+
+      <!-- ================================================================
+           TAB 1: TODAY'S MASTERY & 30-DAY TRACKER
+           ================================================================ -->
+      <section id="panel-today" class="pb-panel active" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Daily Habit Dashboard</span>
+            <h2>Today&rsquo;s Learning &amp; 30-Day Launch Plan</h2>
+          </div>
+          <span class="pb-badge" id="todayDateLabel">Today</span>
+        </div>
+
+        <div class="learn-stats-row">
+          <div class="stat-tile stat-tile--dark">
+            <small>Study Streak</small>
+            <strong id="statStreak">1 Day</strong>
+            <span>Check in daily to grow it</span>
+          </div>
+          <div class="stat-tile">
+            <small>30-Day Checklist</small>
+            <strong id="statChecklist">0 / 12</strong>
+            <span>Action steps completed</span>
+          </div>
+          <div class="stat-tile">
+            <small>Best Quiz Score</small>
+            <strong id="statQuiz">&mdash;</strong>
+            <span>Out of 20 practice Qs</span>
+          </div>
+          <div class="stat-tile">
+            <small>Flashcards Mastered</small>
+            <strong id="statCards">0 / 24</strong>
+            <span>A&ndash;Z terms &amp; ratios</span>
+          </div>
+        </div>
+
+        <!-- Daily Concept of the Day -->
+        <div class="daily-card">
+          <div class="daily-card-top">
+            <span class="eyebrow eyebrow--light" id="dcTag">Daily Concept</span>
+            <div style="display:flex; gap:0.5rem;">
+              <button type="button" id="nextConceptBtn" class="btn btn-outline-light" style="padding:0.4rem 0.85rem; font-size:0.76rem;">Another Concept &rarr;</button>
+            </div>
+          </div>
+          <h3 id="dcTitle">Loading...</h3>
+          <p id="dcBody"></p>
+          <div><span class="daily-formula" id="dcFormula"></span></div>
+        </div>
+
+        <!-- 30-Day Launch Checklist -->
+        <h3 style="font-family:var(--font-display); font-size:1.6rem; margin-bottom:0.85rem;">4-Week Launch Checklist (Part 16 of Your Guide)</h3>
+        <div class="week-grid" id="checklistGrid"></div>
+
+        <!-- Daily Lead Generation Log -->
+        <div style="margin-top:2.25rem; padding-top:1.75rem; border-top:1px solid var(--rule);">
+          <div class="pb-panel-head" style="margin-bottom:1.15rem; padding-bottom:0.85rem;">
+            <div>
+              <span class="eyebrow">Field Notebook &middot; Saved on Device</span>
+              <h2 style="font-size:1.65rem;">Daily Lead Generation Tracker</h2>
+            </div>
+            <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+              <button type="button" id="exportLeadsBtn" class="btn btn-outline" style="padding:0.5rem 0.9rem; font-size:0.78rem;">Export CSV</button>
+            </div>
+          </div>
+
+          <form id="leadForm" class="pb-controls" style="margin-bottom:1.15rem;">
+            <div class="form-row-2" style="grid-template-columns:repeat(auto-fit, minmax(170px, 1fr));">
+              <div class="pb-field">
+                <label for="ldName">Client / Owner Name</label>
+                <input id="ldName" type="text" placeholder="e.g. Suresh Patil" required style="padding:0.6rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+              </div>
+              <div class="pb-field">
+                <label for="ldSource">Phone / Source</label>
+                <input id="ldSource" type="text" placeholder="e.g. Cold Call / Yash" style="padding:0.6rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+              </div>
+              <div class="pb-field">
+                <label for="ldNeed">Need</label>
+                <select id="ldNeed" style="padding:0.6rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;">
+                  <option value="Leave &amp; License">Leave &amp; License</option>
+                  <option value="Rent (Tenant/Owner)">Rent (Tenant/Owner)</option>
+                  <option value="Resale Buy/Sell">Resale Buy/Sell</option>
+                  <option value="Under-Construction">Under-Construction</option>
+                  <option value="Commercial / Shop">Commercial / Shop</option>
+                </select>
+              </div>
+              <div class="pb-field">
+                <label for="ldArea">Area / Budget</label>
+                <input id="ldArea" type="text" placeholder="e.g. Kamothe Sec-22 / 25k" style="padding:0.6rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+              </div>
+              <div class="pb-field">
+                <label for="ldFollow">Next Follow-Up</label>
+                <input id="ldFollow" type="date" style="padding:0.6rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+              </div>
+            </div>
+            <div>
+              <button type="submit" class="btn btn-dark" style="padding:0.65rem 1.25rem; font-size:0.82rem;">+ Add Lead to Tracker</button>
+            </div>
+          </form>
+
+          <div class="table-scroll">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Name</th>
+                  <th>Phone / Source</th>
+                  <th>Need</th>
+                  <th>Area / Budget</th>
+                  <th>Follow-Up</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="leadTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 2: DEAL & LOAN LAB (From Screenshots & Part 8 / 13 / 14)
+           ================================================================ -->
+      <section id="panel-deallab" class="pb-panel" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Hands-On Property Math</span>
+            <h2>Deal Analyzer, Cash Flow Waterfall &amp; Loan Lab</h2>
+          </div>
+          <span class="pb-badge">Indian Rupee (&#8377;) Math</span>
+        </div>
+
+        <div class="sub-tabs" role="tablist">
+          <button type="button" class="sub-tab active" data-sub="investment">2BHK Deal &amp; Cash Flow</button>
+          <button type="button" class="sub-tab" data-sub="commercial">Commercial Escalation &amp; CAM</button>
+          <button type="button" class="sub-tab" data-sub="area">Area, FSI &amp; FOIR Tools</button>
+        </div>
+
+        <!-- SUB 2A: Investment / Panvel 2BHK Analyzer -->
+        <div id="sub-investment" class="sub-pane active">
+          <div class="pb-grid-2">
+            <div class="pb-controls">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem;">
+                <h3>Property &amp; Loan Inputs</h3>
+                <div style="display:flex; gap:0.4rem;">
+                  <button type="button" class="btn-xs" style="color:var(--ink);" id="presetPanvel">Panvel &#8377;80L</button>
+                  <button type="button" class="btn-xs" style="color:var(--ink);" id="presetFlat60">UC &#8377;60L</button>
+                  <button type="button" class="btn-xs" style="color:var(--ink);" id="presetAff40">Aff. &#8377;40L</button>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="dPrice">Agreement Value (&#8377;)</label>
+                  <input id="dPrice" type="number" step="100000" min="500000" value="8000000" />
+                </div>
+                <div class="pb-field">
+                  <label for="dStampPct">Stamp Duty %</label>
+                  <select id="dStampPct">
+                    <option value="7" selected>7% (Male / Standard)</option>
+                    <option value="6">6% (Female 1% Discount)</option>
+                    <option value="5">5% (Gram Panchayat / Base)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="dGstPct">GST Status</label>
+                  <select id="dGstPct">
+                    <option value="0" selected>0% (Ready / OC Received)</option>
+                    <option value="1">1% (Affordable &le; &#8377;45L)</option>
+                    <option value="5">5% (Under-Construction)</option>
+                  </select>
+                </div>
+                <div class="pb-field">
+                  <label for="dLtv">Home Loan LTV (%)</label>
+                  <input id="dLtv" type="number" min="0" max="90" step="5" value="80" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="dRate">Interest Rate (% p.a.)</label>
+                  <input id="dRate" type="number" min="1" max="18" step="0.1" value="8.5" />
+                </div>
+                <div class="pb-field">
+                  <label for="dYears">Tenure (Years)</label>
+                  <input id="dYears" type="number" min="1" max="30" step="1" value="20" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="dRent">Monthly Rent (&#8377;)</label>
+                  <input id="dRent" type="number" min="0" step="1000" value="28000" />
+                </div>
+                <div class="pb-field">
+                  <label for="dVacancy">Vacancy Allowance (%)</label>
+                  <input id="dVacancy" type="number" min="0" max="50" step="1" value="5" />
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="dOpEx">Monthly OpEx (Tax/Maint.)</label>
+                  <input id="dOpEx" type="number" min="0" step="500" value="4000" />
+                </div>
+                <div class="pb-field">
+                  <label for="dApp">Annual Appreciation (%)</label>
+                  <input id="dApp" type="number" min="0" max="20" step="0.5" value="6" />
+                </div>
+              </div>
+
+              <div class="pb-callout">
+                <strong>TDS Sec. 194-IA Check</strong>
+                <span id="dTdsNote">Property &gt; &#8377;50L: buyer deducts 1% TDS from seller&rsquo;s payment (not added on top!).</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="kpi-strip">
+                <div class="kpi-box">
+                  <small>Total Cash Needed</small>
+                  <strong id="kCashOut">&#8377;21,90,000</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Monthly EMI</small>
+                  <strong id="kEmi">&#8377;55,541</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>Cap Rate (NOI / Price)</small>
+                  <strong id="kCap">3.39%</strong>
+                </div>
+                <div class="kpi-box">
+                  <small>DSCR (NOI / EMI&times;12)</small>
+                  <strong id="kDscr">0.41x</strong>
+                </div>
+                <div class="kpi-box" id="kBtcfBox">
+                  <small>Before-Tax Cash Flow / yr</small>
+                  <strong id="kBtcf">-&#8377;3,95,288</strong>
+                </div>
+                <div class="kpi-box" id="kCocBox">
+                  <small>Cash-on-Cash (Yr 1)</small>
+                  <strong id="kCoc">-18.05%</strong>
+                </div>
+              </div>
+
+              <!-- Waterfall SVG Chart -->
+              <div class="chart-card">
+                <h4>Annual Property Cash Flow Waterfall (PGI &rarr; EGI &rarr; NOI &rarr; EMI &rarr; BTCF)</h4>
+                <svg id="waterfallSvg" viewBox="0 0 560 220" style="width:100%; height:auto;" role="img" aria-label="Annual cash flow waterfall bar chart"></svg>
+              </div>
+
+              <!-- 20-Yr Amortization SVG Chart -->
+              <div class="chart-card">
+                <h4>Loan Amortization Schedule: Interest vs. Principal Paid Each Year</h4>
+                <svg id="amortSvg" viewBox="0 0 560 205" style="width:100%; height:auto;" role="img" aria-label="Loan amortization stacked bar chart"></svg>
+                <div class="legend-row" style="justify-content:flex-start; margin-top:0.5rem;">
+                  <span><span class="legend-dot" style="background:#B68B3C;"></span>Interest Paid</span>
+                  <span><span class="legend-dot" style="background:#17110C;"></span>Principal Repaid</span>
+                  <span id="amortSummary" style="color:var(--ink-muted); font-weight:500;"></span>
+                </div>
+              </div>
+
+              <!-- 5-Year Equity Table -->
+              <div class="receipt">
+                <div class="receipt-head">
+                  <span>Acquisition &amp; 5-Year Wealth Projection</span>
+                  <span>Value (&#8377;)</span>
+                </div>
+                <div class="receipt-row"><span>Stamp Duty + Registration (max &#8377;30k) + GST</span><strong id="dGovtCharges">&#8377;5,90,000</strong></div>
+                <div class="receipt-row"><span>Bank Loan (<span id="dLtvOut">80%</span> LTV) / Down Payment</span><strong id="dLoanDp">&#8377;64,00,000 / &#8377;16,00,000</strong></div>
+                <div class="receipt-row"><span>TDS 1% (Subtracted from seller payment)</span><strong id="dTdsAmt">&#8377;80,000</strong></div>
+                <div class="receipt-row receipt-row--sub"><span>Projected Property Value (Year 5 at <span id="dAppOut">6%</span>/yr)</span><strong id="dValY5">&#8377;1,07,05,805</strong></div>
+                <div class="receipt-row"><span>Remaining Loan Balance / Principal Paid Off</span><strong id="dBalY5">&#8377;56,40,140</strong></div>
+                <div class="receipt-row receipt-row--total"><span>Estimated Gross Equity (Year 5)</span><strong id="dEquityY5">&#8377;50,65,665</strong></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB 2B: Commercial Escalation & CAM -->
+        <div id="sub-commercial" class="sub-pane">
+          <div class="pb-grid-2">
+            <div class="pb-controls">
+              <h3>Retail / Office Lease Inputs</h3>
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="cArea">Carpet Area (Sq. Ft.)</label>
+                  <input id="cArea" type="number" min="50" step="50" value="800" />
+                </div>
+                <div class="pb-field">
+                  <label for="cRentPsf">Rent per Sq. Ft. (&#8377;/mo)</label>
+                  <input id="cRentPsf" type="number" min="10" step="5" value="80" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="cCamPsf">CAM per Sq. Ft. (&#8377;/mo)</label>
+                  <input id="cCamPsf" type="number" min="0" step="2" value="12" />
+                </div>
+                <div class="pb-field">
+                  <label for="cEsc">Annual Escalation (%)</label>
+                  <input id="cEsc" type="number" min="0" max="20" step="1" value="5" />
+                </div>
+              </div>
+              <div class="pb-field">
+                <label for="cPropPrice">Purchase Price (for Gross Yield %)</label>
+                <input id="cPropPrice" type="number" min="100000" step="500000" value="10000000" />
+              </div>
+              <div class="pb-callout">
+                <strong>Compounding Trap</strong>
+                Year 3 escalation is charged on Year 2&rsquo;s rent, NOT Year 1&rsquo;s rent. Always show investors the full year-by-year table.
+              </div>
+            </div>
+
+            <div>
+              <div class="kpi-strip">
+                <div class="kpi-box"><small>Yr 1 Base Rent / mo</small><strong id="cmBase">&#8377;64,000</strong></div>
+                <div class="kpi-box"><small>Monthly CAM</small><strong id="cmCam">&#8377;9,600</strong></div>
+                <div class="kpi-box kpi-box--pos"><small>Gross Yield (Yr 1)</small><strong id="cmYield">7.68%</strong></div>
+              </div>
+              <div class="table-scroll">
+                <table class="data-table" style="min-width:440px; font-size:0.81rem;">
+                  <thead>
+                    <tr>
+                      <th style="padding:0.65rem 0.6rem;">Year</th>
+                      <th style="padding:0.65rem 0.6rem;">Base Rent</th>
+                      <th style="padding:0.65rem 0.6rem;">CAM</th>
+                      <th style="padding:0.65rem 0.6rem;">Total / mo</th>
+                      <th style="padding:0.65rem 0.6rem;">Annual Base</th>
+                    </tr>
+                  </thead>
+                  <tbody id="cmTableBody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SUB 2C: Area, FSI & FOIR Converter -->
+        <div id="sub-area" class="sub-pane">
+          <div class="pb-grid-2">
+            <div class="pb-controls">
+              <h3>Land &amp; Flat Area Converter</h3>
+              <div class="pb-field">
+                <label for="uSqm">Square Meters (Index II value)</label>
+                <input id="uSqm" type="number" min="0" step="1" value="60" />
+              </div>
+              <div class="pb-field">
+                <label for="uSqft">Square Feet (Sq. Ft.)</label>
+                <input id="uSqft" type="number" min="0" step="10" value="645.6" />
+              </div>
+              <div class="form-row-2">
+                <div class="pb-field">
+                  <label for="uPrice">Total Price (&#8377;)</label>
+                  <input id="uPrice" type="number" min="0" step="100000" value="6000000" />
+                </div>
+                <div class="pb-field">
+                  <label for="uFsi">Plot FSI Ratio</label>
+                  <input id="uFsi" type="number" min="0.1" max="10" step="0.1" value="1.5" />
+                </div>
+              </div>
+              <div class="receipt">
+                <div class="receipt-row"><span>Rate per Sq. Ft. (on Carpet Area)</span><strong id="uRatePsf">&#8377;9,294 / sq.ft</strong></div>
+                <div class="receipt-row"><span>Equivalent Guntha (1 Guntha = 1,089 sq.ft)</span><strong id="uGuntha">0.59 Guntha</strong></div>
+                <div class="receipt-row"><span>Equivalent Acre (43,560 sq.ft)</span><strong id="uAcre">0.015 Acre</strong></div>
+                <div class="receipt-row receipt-row--sub"><span>Max Allowed Built-Up (Plot &times; FSI)</span><strong id="uBuiltUp">90.0 Sq. Mt.</strong></div>
+              </div>
+            </div>
+
+            <div class="pb-controls">
+              <h3>Home Loan FOIR Eligibility Check</h3>
+              <div class="pb-field">
+                <label for="foirInc">Monthly Take-Home Income (&#8377;)</label>
+                <input id="foirInc" type="number" min="0" step="5000" value="100000" />
+              </div>
+              <div class="pb-field">
+                <label for="foirExist">Existing Monthly EMIs (Car/Personal) (&#8377;)</label>
+                <input id="foirExist" type="number" min="0" step="1000" value="10000" />
+              </div>
+              <div class="pb-field">
+                <div class="pb-field-top">
+                  <label for="foirPct">Bank FOIR Cap (%)</label>
+                  <span id="foirPctVal" class="pb-val">50%</span>
+                </div>
+                <input id="foirPct" type="range" min="35" max="60" step="5" value="50" />
+              </div>
+              <div class="receipt">
+                <div class="receipt-row"><span>Max Total EMIs Allowed</span><strong id="foirCapAmt">&#8377;50,000 / mo</strong></div>
+                <div class="receipt-row"><span>Minus Existing EMIs</span><strong id="foirMinus">-&#8377;10,000 / mo</strong></div>
+                <div class="receipt-row receipt-row--total"><span>Max New Home Loan EMI</span><strong id="foirMaxEmi">&#8377;40,000</strong></div>
+              </div>
+              <p class="pb-hint">At 8.5% for 20 years, this EMI supports roughly <strong id="foirLoanApprox">&#8377;46,09,264</strong> in loan amount.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 3: VISUAL CONCEPTS, DOCS & NAVI MUMBAI MICRO-MARKETS
+           ================================================================ -->
+      <section id="panel-concepts" class="pb-panel" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Reference Vault &middot; From PDF &amp; Notes</span>
+            <h2>Market Cycles, Valuation, Docs &amp; Micro-Markets</h2>
+          </div>
+          <span class="pb-badge">Searchable Cheat Sheet</span>
+        </div>
+
+        <!-- 4-Phase Market Cycle -->
+        <h3 style="font-family:var(--font-display); font-size:1.55rem; margin-bottom:0.75rem;">The 4-Phase Real Estate Market Cycle</h3>
+        <div class="cycle-grid">
+          <button type="button" class="cycle-btn selected" data-cycle="recovery">
+            <small>Phase 1</small><strong>Recovery</strong>
+          </button>
+          <button type="button" class="cycle-btn" data-cycle="expansion">
+            <small>Phase 2</small><strong>Expansion</strong>
+          </button>
+          <button type="button" class="cycle-btn" data-cycle="hypersupply">
+            <small>Phase 3</small><strong>Hypersupply</strong>
+          </button>
+          <button type="button" class="cycle-btn" data-cycle="recession">
+            <small>Phase 4</small><strong>Recession</strong>
+          </button>
+        </div>
+        <div class="flow-detail" style="margin-bottom:2rem;">
+          <span class="eyebrow eyebrow--light" id="cycTag">Phase 1 &middot; Bottoming Out</span>
+          <h3 id="cycTitle">Recovery</h3>
+          <p id="cycDesc">High vacancy and low new construction; rents stabilize as excess supply slowly gets absorbed. Smart investors start scouting value buys before prices rise.</p>
+        </div>
+
+        <!-- 3 Valuation Approaches -->
+        <h3 style="font-family:var(--font-display); font-size:1.55rem; margin-bottom:0.75rem;">3 Ways Banks &amp; Investors Value Property</h3>
+        <div class="index-list" style="margin-top:0; padding-top:1rem; margin-bottom:2rem;">
+          <div class="index-item">
+            <span class="index-num">01</span>
+            <h4>Sales Comparison (Market)</h4>
+            <p>Recent registered sale prices of similar nearby flats &plusmn; adjustments for floor, view, age &amp; amenities. Best for residential flats &amp; plots.</p>
+          </div>
+          <div class="index-item">
+            <span class="index-num">02</span>
+            <h4>Income Capitalization</h4>
+            <p><strong>Value = NOI &divide; Cap Rate.</strong> Best for leased offices, retail shops, warehouses &amp; investment rental flats.</p>
+          </div>
+          <div class="index-item">
+            <span class="index-num">03</span>
+            <h4>Cost Approach</h4>
+            <p><strong>Land Value + Replacement Construction Cost &minus; Depreciation.</strong> Best for new developments, schools, hospitals &amp; unique buildings.</p>
+          </div>
+        </div>
+
+        <!-- Navi Mumbai & Panvel Micro-Market Table -->
+        <h3 style="font-family:var(--font-display); font-size:1.55rem; margin-bottom:0.5rem;">Navi Mumbai &amp; Panvel Micro-Market Scorecard</h3>
+        <p class="pb-hint" style="margin-bottom:0.85rem;">Compare nodes clearly and add your own desk notes from Yash Enterprises Index II logs (saved automatically).</p>
+        <div class="table-scroll" style="margin-bottom:1.15rem;">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Node / Area</th>
+                <th>Buyer / Tenant Profile</th>
+                <th>Core Strength</th>
+                <th>Key Checkpoints</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kamothe</strong></td>
+                <td>Working professionals, young families, budget-conscious tenants</td>
+                <td>Mansarovar &amp; Khandeshwar stations, Sion-Panvel Highway, schools, daily markets</td>
+                <td>CIDCO transfer status, building age, OC availability, water &amp; parking</td>
+              </tr>
+              <tr>
+                <td><strong>Kharghar</strong></td>
+                <td>Families, students, corporate pros seeking planned greenery</td>
+                <td>Wide planned roads, colleges, Central Park, Metro connectivity, gated complexes</td>
+                <td>Compare RERA Carpet Area across towers; check builder track record</td>
+              </tr>
+              <tr>
+                <td><strong>Panvel (Old &amp; New)</strong></td>
+                <td>Long-term investors, airport-corridor buyers, Mumbai/Pune commuters</td>
+                <td>Major rail junction, NMIA proximity, Expressway, expanding townships</td>
+                <td>Separate CIDCO-planned nodes vs. private NA/Gram Panchayat; verify 7/12 &amp; CC/OC</td>
+              </tr>
+              <tr>
+                <td><strong>Kalamboli / Roadpali</strong></td>
+                <td>Industrial/logistics staff, first-time buyers, value tenants</td>
+                <td>JNPT/highway corridors, warehousing hubs, affordable entry pricing</td>
+                <td>Society conveyance status, commercial noise, station distance</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pb-field" style="margin-bottom:2rem;">
+          <label for="fieldNotes" style="font-size:0.78rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--brass);">My Live Micro-Market Field Notes (Saved on Device)</label>
+          <textarea id="fieldNotes" rows="3" placeholder="Example: Kamothe Sec-22 | 1BHK Carpet 410 sqft | Rent ₹16k–₹18k | Deposit ₹50k..." style="padding:0.75rem 0.9rem; border:1px solid var(--rule-strong); border-radius:4px; background:var(--bg-canvas); width:100%;"></textarea>
+        </div>
+
+        <!-- Searchable MahaRERA & Docs Vault -->
+        <h3 style="font-family:var(--font-display); font-size:1.55rem; margin-bottom:0.5rem;">Maharashtra Documents &amp; MahaRERA Forms Cheat Sheet</h3>
+        <input type="search" id="refSearch" class="search-input" placeholder="Search: Index II, CIDCO, Form G, PMLA, 7/12, DLP..." />
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Item / Form</th>
+                <th>Category</th>
+                <th>Plain-English Meaning &amp; Rule</th>
+              </tr>
+            </thead>
+            <tbody id="refTableBody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 4: SCRIPTS, OBJECTIONS & COMMUNICATION / VOICE GYM
+           ================================================================ -->
+      <section id="panel-scripts" class="pb-panel" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Confidence &amp; Closing Practice</span>
+            <h2>Sales Scripts, Objections &amp; Voice Gym</h2>
+          </div>
+          <span class="pb-badge">Practice Out Loud Daily</span>
+        </div>
+
+        <!-- Customizer -->
+        <div class="pb-controls" style="margin-bottom:1.5rem;">
+          <h3>Customize Your Script Variables</h3>
+          <div class="form-row-2" style="grid-template-columns:repeat(auto-fit, minmax(180px, 1fr));">
+            <div class="pb-field">
+              <label for="scName">Your Name</label>
+              <input id="scName" type="text" value="Prince" style="padding:0.55rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+            </div>
+            <div class="pb-field">
+              <label for="scArea">Target Area / Node</label>
+              <input id="scArea" type="text" value="Kamothe" style="padding:0.55rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+            </div>
+            <div class="pb-field">
+              <label for="scClient">Client / Owner Name</label>
+              <input id="scClient" type="text" value="Sharma Ji" style="padding:0.55rem 0.75rem; background:#fff; border:1px solid var(--rule-strong); border-radius:4px;" />
+            </div>
+          </div>
+        </div>
+
+        <div id="scriptsList"></div>
+
+        <!-- Objection Handling Flash Cards -->
+        <h3 style="font-family:var(--font-display); font-size:1.55rem; margin:2rem 0 0.75rem;">Top 6 Client Objections (Tap to Reveal Response)</h3>
+        <div class="obj-grid" id="objectionsGrid"></div>
+
+        <!-- Voice Modulation & Filler-Word Gym (From Phone Screenshot!) -->
+        <div style="margin-top:2.25rem;" class="pb-grid-2">
+          <div class="gym-box">
+            <span class="eyebrow eyebrow--light">60-Second Pitch Practice Timer</span>
+            <p style="font-size:0.88rem; color:var(--ink-light-muted);">Read one script out loud. Slow down, pause on numbers, and tap the Filler counter every time you say &ldquo;umm&rdquo;, &ldquo;ahhh&rdquo;, &ldquo;you know&rdquo;, or &ldquo;matlab&rdquo;.</p>
+            <div class="gym-readouts">
+              <div class="gym-tile">
+                <small>Timer</small>
+                <strong id="gymTimer">01:00</strong>
+              </div>
+              <div class="gym-tile">
+                <small>Filler Words</small>
+                <strong id="gymFillers">0</strong>
+              </div>
+            </div>
+            <div style="display:flex; flex-wrap:wrap; gap:0.65rem;">
+              <button type="button" id="gymStartBtn" class="btn btn-brass">Start 60s</button>
+              <button type="button" id="gymFillerBtn" class="btn btn-outline-light">+1 Filler Word</button>
+              <button type="button" id="gymResetBtn" class="btn btn-outline-light">Reset</button>
+            </div>
+          </div>
+
+          <div class="pb-controls">
+            <h3>Communication Mastery Pillars</h3>
+            <label class="check-item"><input type="checkbox" class="comm-chk" data-k="voice" /><span><strong>Voice Modulation:</strong> Vary pitch, speed &amp; pauses so key points (carpet area, total cost) land with calm authority.</span></label>
+            <label class="check-item"><input type="checkbox" class="comm-chk" data-k="filler" /><span><strong>Eliminate Filler Words:</strong> Replace &ldquo;umm / ahhh / you know&rdquo; with a clean 1-second silent pause.</span></label>
+            <label class="check-item"><input type="checkbox" class="comm-chk" data-k="build" /><span><strong>Building Conversations:</strong> Listen 70%, ask calm follow-up questions (location, budget, timeline) before pitching.</span></label>
+            <label class="check-item"><input type="checkbox" class="comm-chk" data-k="hesit" /><span><strong>Overcoming Hesitation:</strong> Dial 3 warm or cold calls inside the first 15 minutes before overthinking.</span></label>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 5: MAHARERA & PROPERTY MATH QUIZ (20 QUESTIONS)
+           ================================================================ -->
+      <section id="panel-quiz" class="pb-panel" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Exam Prep &middot; No Negative Marking</span>
+            <h2>MahaRERA &amp; Property Math Quiz (20 Questions)</h2>
+          </div>
+          <span class="pb-badge" id="quizBestBadge">Best: &mdash;</span>
+        </div>
+
+        <div class="quiz-progress"><div class="quiz-progress-fill" id="quizBar" style="width:5%;"></div></div>
+        <div id="quizArea" class="quiz-card"></div>
+      </section>
+
+      <!-- ================================================================
+           TAB 6: INTERACTIVE FLASHCARDS (24 TERMS)
+           ================================================================ -->
+      <section id="panel-flashcards" class="pb-panel" role="tabpanel">
+        <div class="pb-panel-head">
+          <div>
+            <span class="eyebrow">Quick Daily Recall</span>
+            <h2>A&ndash;Z Real Estate &amp; MahaRERA Flashcards</h2>
+          </div>
+          <span class="pb-badge" id="fcProgressBadge">0 / 24 Mastered</span>
+        </div>
+
+        <div class="fc-controls" style="margin-bottom:0.75rem;">
+          <button type="button" class="sub-tab active" data-fcfilter="all">All (24)</button>
+          <button type="button" class="sub-tab" data-fcfilter="todo">To Learn</button>
+          <button type="button" class="sub-tab" data-fcfilter="done">Mastered</button>
+          <button type="button" class="sub-tab" id="fcShuffleBtn">Shuffle</button>
+        </div>
+
+        <div class="flashcard-stage">
+          <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Flip flashcard">
+            <div class="fc-face fc-front">
+              <small id="fcCategory">MahaRERA</small>
+              <h3 id="fcTerm">Allottee</h3>
+              <span style="font-size:0.78rem; color:var(--ink-light-muted);">Tap card to flip &amp; see answer</span>
+            </div>
+            <div class="fc-face fc-back">
+              <small style="font-size:0.7rem; letter-spacing:0.12em; text-transform:uppercase; color:var(--brass); font-weight:700;" id="fcTermBack">Allottee</small>
+              <p id="fcDef">Definition</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="fc-controls">
+          <button type="button" class="btn btn-outline" id="fcPrevBtn">&larr; Previous</button>
+          <button type="button" class="btn btn-dark" id="fcMasterBtn">Mark as Mastered</button>
+          <button type="button" class="btn btn-outline" id="fcNextBtn">Next &rarr;</button>
+        </div>
+        <p id="fcCount" style="text-align:center; margin-top:0.75rem; font-size:0.82rem; color:var(--ink-muted);"></p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <strong>WISEMAN</strong>
+          <span>Daily Academy &middot; Prince Mukesh Kumar Yadav</span>
+        </div>
+        <div class="footer-links">
+          <a href="index.html">Portfolio Home</a>
+          <a href="playbook.html">MREA Playbook</a>
+          <a href="https://wa.me/918850128212?s=t" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Wiseman &mdash; Progress stays saved right in your browser.</span>
+        <span>Kamothe, Navi Mumbai, Maharashtra</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmtINR = (n) => (n < 0 ? '-\u20B9' : '\u20B9') + Math.abs(Math.round(n)).toLocaleString('en-IN');
+    const escHtml = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+
+    const store = {
+      get(k, fallback) {
+        try { const v = localStorage.getItem('wm_academy_' + k); return v ? JSON.parse(v) : fallback; } catch { return fallback; }
+      },
+      set(k, v) {
+        try { localStorage.setItem('wm_academy_' + k, JSON.stringify(v)); } catch {}
+      }
+    };
+
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileNav = document.getElementById('mobileNav');
+    menuToggle.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(open));
+    });
+
+    // Main Tabs + Hash Deep-Link
+    const tabBtns = document.querySelectorAll('.pb-tab');
+    const tabPanels = document.querySelectorAll('.pb-panel');
+    function activateTab(target, scroll = false) {
+      const panel = document.getElementById('panel-' + target);
+      if (!panel) return;
+      tabBtns.forEach((b) => {
+        const active = b.dataset.tab === target;
+        b.classList.toggle('active', active);
+        b.setAttribute('aria-selected', String(active));
+        if (active && scroll) b.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+      });
+      tabPanels.forEach((p) => p.classList.remove('active'));
+      panel.classList.add('active');
+    }
+    tabBtns.forEach((b) => b.addEventListener('click', () => {
+      activateTab(b.dataset.tab, true);
+      history.replaceState(null, '', '#' + b.dataset.tab);
+    }));
+    const h = window.location.hash.replace('#', '');
+    if (h && document.getElementById('panel-' + h)) activateTab(h, true);
+    window.addEventListener('hashchange', () => {
+      const nh = window.location.hash.replace('#', '');
+      if (nh && document.getElementById('panel-' + nh)) activateTab(nh, true);
+    });
+
+    // Sub-tabs inside Deal Lab
+    document.querySelectorAll('.sub-tab[data-sub]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.sub-tab[data-sub]').forEach((x) => x.classList.remove('active'));
+        document.querySelectorAll('.sub-pane').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('sub-' + btn.dataset.sub).classList.add('active');
+      });
+    });
+
+    // --- Streak Tracker ---
+    const todayStr = new Date().toISOString().slice(0, 10);
+    document.getElementById('todayDateLabel').textContent = new Date().toLocaleDateString('en-IN', { weekday:'short', day:'numeric', month:'short', year:'numeric' });
+    const streakData = store.get('streak', { count: 0, last: '' });
+    if (streakData.last !== todayStr) {
+      const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      streakData.count = streakData.last === yesterday ? streakData.count + 1 : 1;
+      streakData.last = todayStr;
+      store.set('streak', streakData);
+    }
+    document.getElementById('statStreak').textContent = streakData.count === 1 ? '1 Day' : `${streakData.count} Days`;
+
+    // --- Daily Concepts ---
+    const concepts = [
+      { tag:'Measurement Rule', title:'RERA Carpet Area Trick', body:'Ask yourself: "Does the housing society paint this wall, or do I paint it?" Anything outside that the society paints (outer walls, lobby, staircase, balconies) is NOT RERA Carpet Area.', formula:'1 Sq. Mt. = 10.76 Sq. Ft.' },
+      { tag:'MahaRERA Escrow', title:'The 70 / 30 Project Rule', body:'Builders must park 70% of buyer collections in a dedicated escrow account strictly for construction and land costs. Money comes out only when Architect (Form 1), Engineer (Form 2) & CA (Form 3) certify real progress.', formula:'70% Escrow | 30% Expense Account' },
+      { tag:'Tax Trap to Avoid', title:'TDS (Sec. 194-IA) Is Subtracted', body:'On property purchases above \u20B950 lakh, 1% TDS is NOT an extra cost added on top. The buyer deducts 1% from the seller\'s payment and deposits it with the govt. via Form 26QB to get Form 16B.', formula:'Above \u20B950L: Seller gets 99% | Govt gets 1%' },
+      { tag:'Investor Ratio', title:'Why DSCR Matters to Banks', body:'Debt Service Coverage Ratio tells you whether a property\'s operating income covers its loan EMI. Commercial lenders usually expect DSCR \u2265 1.20x before approving.', formula:'DSCR = NOI \u00F7 Annual Debt Service' },
+      { tag:'Compliance', title:'PMLA Thresholds for Agents', body:'If annual turnover crosses \u20B920 lakh, agents must maintain KYC and transaction records for 5 years — even for rentals and resales — and report Principal Officer in Form 6 Table C.', formula:'\u20B920L Turnover | \u20B910L Cash | \u20B950L Deal' },
+      { tag:'Communication', title:'Replace Fillers with Silence', body:'Saying "umm", "ahhh", or "you know" sounds hesitant on cold calls. Pause quietly for 1 second before stating carpet area or total cost — silence signals confidence.', formula:'Pause 1s > Filler Word' },
+      { tag:'Residential vs Commercial', title:'Indian Yield Reality Check', body:'In Navi Mumbai, residential flats typically yield 3%\u20134% gross while home loans cost ~8.5%. Early years are often cash-flow negative, so wealth comes from appreciation + loan paydown. Commercial shops often yield 6%\u20138%.', formula:'Gross Yield = (Annual Rent \u00F7 Price) \u00D7 100' },
+      { tag:'Navi Mumbai Fact', title:'CIDCO Transfer NOC', body:'In planned nodes like Kamothe, Kharghar, and New Panvel, CIDCO allocates plots on long-term lease (usually 60 years). Always check CIDCO Transfer NOC & society arrears on resales.', formula:'Sale Deed + Index II + OC + CIDCO NOC' }
+    ];
+    let cIdx = new Date().getDate() % concepts.length;
+    function renderConcept() {
+      const c = concepts[cIdx];
+      document.getElementById('dcTag').textContent = 'Daily Concept \u00B7 ' + c.tag;
+      document.getElementById('dcTitle').textContent = c.title;
+      document.getElementById('dcBody').textContent = c.body;
+      document.getElementById('dcFormula').textContent = c.formula;
+    }
+    document.getElementById('nextConceptBtn').addEventListener('click', () => {
+      cIdx = (cIdx + 1) % concepts.length;
+      renderConcept();
+    });
+    renderConcept();
+
+    // --- 4-Week Checklist ---
+    const weeks = [
+      { title:'Week 1: Foundations', items:['Memorize RERA Carpet Area vs Built-Up & Super Built-Up','Revise MahaRERA Forms A\u2013K & 70/30 Escrow rule','Write 3 full buying cost sheets (Stamp + Reg + GST + TDS) on paper'] },
+      { title:'Week 2: Micro-Market', items:['Pick 3 nearby sectors (e.g. Kamothe / Kharghar)','Log 15 live flat/shop listings (carpet, rent/price, OC status)','Check 2 under-construction projects on maharera.maharashtra.gov.in'] },
+      { title:'Week 3: Database & Scripts', items:['Write 50\u2013100 contacts into your Mets database','Practice Scripts 1\u20133 out loud using the 60s Voice Gym','Send 10 friendly check-in calls or messages per day'] },
+      { title:'Week 4: Consistent Pipeline', items:['Protect 2\u20133 morning hours strictly for Lead Generation','Log every client call, agreement & follow-up date below','Take the 20-question MahaRERA Quiz and score 18+'] }
+    ];
+    const doneChecks = store.get('checks', {});
+    function renderChecklist() {
+      const grid = document.getElementById('checklistGrid');
+      let total = 0, checked = 0;
+      grid.innerHTML = weeks.map((w, wi) => {
+        const itemsHtml = w.items.map((txt, ii) => {
+          const key = `w${wi}_${ii}`;
+          total++;
+          const isDone = Boolean(doneChecks[key]);
+          if (isDone) checked++;
+          return `<label class="check-item ${isDone ? 'done' : ''}"><input type="checkbox" data-chk="${key}" ${isDone ? 'checked' : ''} /><span>${escHtml(txt)}</span></label>`;
+        }).join('');
+        return `<div class="week-card"><h4>${escHtml(w.title)}<span>${w.items.length} tasks</span></h4>${itemsHtml}</div>`;
+      }).join('');
+      document.getElementById('statChecklist').textContent = `${checked} / ${total}`;
+      grid.querySelectorAll('input[data-chk]').forEach((inp) => {
+        inp.addEventListener('change', () => {
+          doneChecks[inp.dataset.chk] = inp.checked;
+          store.set('checks', doneChecks);
+          renderChecklist();
+        });
+      });
+    }
+    renderChecklist();
+
+    // --- Daily Lead Generation Log ---
+    let leads = store.get('leads', [
+      { date: todayStr, name:'Example: Rajesh Verma', source:'Past Yash Client', need:'Leave & License', area:'Kamothe Sec-18 / \u20B922k', follow:'' }
+    ]);
+    function renderLeads() {
+      const tb = document.getElementById('leadTableBody');
+      if (!leads.length) {
+        tb.innerHTML = `<tr><td colspan="7" style="text-align:center; color:var(--ink-muted);">No leads logged yet. Add your first call or inquiry above.</td></tr>`;
+        return;
+      }
+      tb.innerHTML = leads.map((l, i) => `
+        <tr>
+          <td>${escHtml(l.date)}</td>
+          <td><strong>${escHtml(l.name)}</strong></td>
+          <td>${escHtml(l.source || '-')}</td>
+          <td>${escHtml(l.need)}</td>
+          <td>${escHtml(l.area || '-')}</td>
+          <td>${escHtml(l.follow || '-')}</td>
+          <td><button type="button" class="btn-xs" data-del="${i}">Delete</button></td>
+        </tr>`).join('');
+      tb.querySelectorAll('[data-del]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          leads.splice(Number(btn.dataset.del), 1);
+          store.set('leads', leads);
+          renderLeads();
+        });
+      });
+    }
+    document.getElementById('leadForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('ldName').value.trim();
+      if (!name) return;
+      leads.unshift({
+        date: todayStr,
+        name,
+        source: document.getElementById('ldSource').value.trim(),
+        need: document.getElementById('ldNeed').value,
+        area: document.getElementById('ldArea').value.trim(),
+        follow: document.getElementById('ldFollow').value
+      });
+      store.set('leads', leads);
+      e.target.reset();
+      renderLeads();
+    });
+    document.getElementById('exportLeadsBtn').addEventListener('click', () => {
+      const rows = [['Date','Name','Source','Need','Area/Budget','Follow-Up'], ...leads.map((l) => [l.date,l.name,l.source,l.need,l.area,l.follow])];
+      const csv = rows.map((r) => r.map((v) => `"${String(v||'').replace(/"/g,'""')}"`).join(',')).join('\n');
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(new Blob([csv], { type:'text/csv' }));
+      a.download = 'wiseman-leads.csv';
+      a.click();
+    });
+    renderLeads();
+
+    // --- TAB 2A: Deal & Loan Analyzer ---
+    function calcEMI(P, annualRate, years) {
+      if (P <= 0 || years <= 0) return 0;
+      const r = annualRate / 1200;
+      const n = years * 12;
+      if (r === 0) return P / n;
+      return P * r * Math.pow(1 + r, n) / (Math.pow(1 + r, n) - 1);
+    }
+    function updateDeal() {
+      const price = Math.max(0, parseFloat(document.getElementById('dPrice').value) || 0);
+      const stampPct = parseFloat(document.getElementById('dStampPct').value) || 7;
+      const gstPct = parseFloat(document.getElementById('dGstPct').value) || 0;
+      const ltv = Math.min(90, Math.max(0, parseFloat(document.getElementById('dLtv').value) || 0));
+      const rate = Math.max(0, parseFloat(document.getElementById('dRate').value) || 0);
+      const years = Math.min(30, Math.max(1, parseInt(document.getElementById('dYears').value, 10) || 20));
+      const rent = Math.max(0, parseFloat(document.getElementById('dRent').value) || 0);
+      const vac = Math.min(50, Math.max(0, parseFloat(document.getElementById('dVacancy').value) || 0));
+      const opexMo = Math.max(0, parseFloat(document.getElementById('dOpEx').value) || 0);
+      const appPct = Math.max(0, parseFloat(document.getElementById('dApp').value) || 0);
+
+      const stamp = price * (stampPct / 100);
+      const reg = Math.min(price * 0.01, 30000);
+      const gst = price * (gstPct / 100);
+      const govtCharges = stamp + reg + gst;
+      const tds = price > 5000000 ? price * 0.01 : 0;
+
+      const loan = price * (ltv / 100);
+      const dp = price - loan;
+      const cashOut = dp + govtCharges;
+      const emi = calcEMI(loan, rate, years);
+      const annualDebt = emi * 12;
+
+      const pgi = rent * 12;
+      const egi = pgi * (1 - vac / 100);
+      const noi = egi - opexMo * 12;
+      const btcf = noi - annualDebt;
+      const capRate = price > 0 ? (noi / price) * 100 : 0;
+      const dscr = annualDebt > 0 ? noi / annualDebt : 0;
+      const coc = cashOut > 0 ? (btcf / cashOut) * 100 : 0;
+
+      document.getElementById('kCashOut').textContent = fmtINR(cashOut);
+      document.getElementById('kEmi').textContent = fmtINR(emi);
+      document.getElementById('kCap').textContent = capRate.toFixed(2) + '%';
+      document.getElementById('kDscr').textContent = annualDebt > 0 ? dscr.toFixed(2) + 'x' : 'N/A';
+      document.getElementById('kBtcf').textContent = fmtINR(btcf);
+      document.getElementById('kCoc').textContent = coc.toFixed(2) + '%';
+      document.getElementById('kBtcfBox').className = 'kpi-box ' + (btcf < 0 ? 'kpi-box--neg' : 'kpi-box--pos');
+      document.getElementById('kCocBox').className = 'kpi-box ' + (coc < 0 ? 'kpi-box--neg' : 'kpi-box--pos');
+
+      document.getElementById('dGovtCharges').textContent = fmtINR(govtCharges);
+      document.getElementById('dLtvOut').textContent = ltv + '%';
+      document.getElementById('dLoanDp').textContent = `${fmtINR(loan)} / ${fmtINR(dp)}`;
+      document.getElementById('dTdsAmt').textContent = fmtINR(tds);
+      document.getElementById('dTdsNote').textContent = tds > 0
+        ? `Above \u20B950L: buyer deducts ${fmtINR(tds)} TDS from seller (pays seller ${fmtINR(price - tds)}, Form 26QB).`
+        : 'Below/at \u20B950L: TDS Sec. 194-IA is \u20B90.';
+
+      // Amortization loop
+      const r = rate / 1200;
+      let bal = loan;
+      let balY5 = loan;
+      let totalInt = 0;
+      const yrData = [];
+      for (let y = 1; y <= years; y++) {
+        let yrInt = 0, yrPrin = 0;
+        for (let m = 0; m < 12; m++) {
+          const intP = bal * r;
+          const prinP = Math.min(bal, Math.max(0, emi - intP));
+          yrInt += intP; yrPrin += prinP; bal -= prinP;
+        }
+        totalInt += yrInt;
+        if (y === Math.min(5, years)) balY5 = Math.max(0, bal);
+        yrData.push({ y, yrInt, yrPrin });
+      }
+      const valY5 = price * Math.pow(1 + appPct / 100, 5);
+      document.getElementById('dAppOut').textContent = appPct + '%';
+      document.getElementById('dValY5').textContent = fmtINR(valY5);
+      document.getElementById('dBalY5').textContent = `${fmtINR(balY5)} (${fmtINR(loan - balY5)} paid)`;
+      document.getElementById('dEquityY5').textContent = fmtINR(valY5 - balY5);
+      document.getElementById('amortSummary').textContent = `Total Interest: ${fmtINR(totalInt)}`;
+
+      // Render Waterfall SVG
+      const wf = [
+        { label:'PGI', val:pgi, col:'#17110C' },
+        { label:'EGI', val:egi, col:'#3C2A21' },
+        { label:'NOI', val:noi, col:'#8F6B28' },
+        { label:'EMI/yr', val:annualDebt, col:'#7A5A3E' },
+        { label:'BTCF', val:btcf, col: btcf < 0 ? '#8B342C' : '#2E643B' }
+      ];
+      const maxAbs = Math.max(100000, ...wf.map((d) => Math.abs(d.val)));
+      const zeroY = btcf < 0 ? 128 : 196;
+      const maxH = btcf < 0 ? 96 : 162;
+      let wfSvg = `<line x1="20" y1="${zeroY}" x2="540" y2="${zeroY}" stroke="rgba(28,21,15,0.28)" stroke-width="1"/>`;
+      wf.forEach((d, idx) => {
+        const bw = 72;
+        const x = 44 + idx * 100;
+        const hBar = Math.max(4, (Math.abs(d.val) / maxAbs) * maxH);
+        const y = d.val >= 0 ? zeroY - hBar : zeroY;
+        const valText = (d.val < 0 ? '-' : '') + '\u20B9' + (Math.abs(d.val) / 100000).toFixed(2) + 'L';
+        const txtY = d.val >= 0 ? y - 7 : y + hBar + 15;
+        wfSvg += `<rect x="${x}" y="${y}" width="${bw}" height="${hBar}" rx="4" fill="${d.col}"/>`;
+        wfSvg += `<text x="${x + bw / 2}" y="${txtY}" text-anchor="middle" font-size="11.5" font-weight="700" fill="${d.col}">${valText}</text>`;
+        wfSvg += `<text x="${x + bw / 2}" y="236" text-anchor="middle" font-size="12" font-weight="600" fill="#43372C">${d.label}</text>`;
+      });
+      document.getElementById('waterfallSvg').innerHTML = wfSvg;
+
+      // Render Amortization SVG
+      const maxYr = Math.max(1, ...yrData.map((d) => d.yrInt + d.yrPrin));
+      const slot = 510 / yrData.length;
+      const bw2 = Math.max(4, slot * 0.72);
+      let amSvg = `<line x1="25" y1="175" x2="538" y2="175" stroke="rgba(28,21,15,0.25)" stroke-width="1"/>`;
+      yrData.forEach((d, i) => {
+        const x = 28 + i * slot;
+        const pH = (d.yrPrin / maxYr) * 145;
+        const iH = (d.yrInt / maxYr) * 145;
+        amSvg += `<rect x="${x}" y="${175 - pH}" width="${bw2}" height="${pH}" fill="#17110C"/>`;
+        amSvg += `<rect x="${x}" y="${175 - pH - iH}" width="${bw2}" height="${iH}" fill="#B68B3C"/>`;
+        if (i === 0 || (i + 1) % 5 === 0 || i === yrData.length - 1) {
+          amSvg += `<text x="${x + bw2 / 2}" y="194" text-anchor="middle" font-size="10" fill="#5E5043">Y${d.y}</text>`;
+        }
+      });
+      document.getElementById('amortSvg').innerHTML = amSvg;
+    }
+
+    ['dPrice','dStampPct','dGstPct','dLtv','dRate','dYears','dRent','dVacancy','dOpEx','dApp'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', updateDeal);
+      document.getElementById(id).addEventListener('change', updateDeal);
+    });
+    document.getElementById('presetPanvel').addEventListener('click', () => {
+      document.getElementById('dPrice').value = 8000000; document.getElementById('dStampPct').value = 7;
+      document.getElementById('dGstPct').value = 0; document.getElementById('dRent').value = 28000;
+      document.getElementById('dOpEx').value = 4000; updateDeal();
+    });
+    document.getElementById('presetFlat60').addEventListener('click', () => {
+      document.getElementById('dPrice').value = 6000000; document.getElementById('dStampPct').value = 7;
+      document.getElementById('dGstPct').value = 5; document.getElementById('dRent').value = 18000;
+      document.getElementById('dOpEx').value = 3000; updateDeal();
+    });
+    document.getElementById('presetAff40').addEventListener('click', () => {
+      document.getElementById('dPrice').value = 4000000; document.getElementById('dStampPct').value = 6;
+      document.getElementById('dGstPct').value = 1; document.getElementById('dRent').value = 14000;
+      document.getElementById('dOpEx').value = 2000; updateDeal();
+    });
+    updateDeal();
+
+    // --- TAB 2B: Commercial Escalation ---
+    function updateCommercial() {
+      const area = Math.max(0, parseFloat(document.getElementById('cArea').value) || 0);
+      const rpsf = Math.max(0, parseFloat(document.getElementById('cRentPsf').value) || 0);
+      const camPsf = Math.max(0, parseFloat(document.getElementById('cCamPsf').value) || 0);
+      const esc = Math.max(0, parseFloat(document.getElementById('cEsc').value) || 0) / 100;
+      const price = Math.max(1, parseFloat(document.getElementById('cPropPrice').value) || 1);
+
+      const yr1Base = area * rpsf;
+      const cam = area * camPsf;
+      document.getElementById('cmBase').textContent = fmtINR(yr1Base);
+      document.getElementById('cmCam').textContent = fmtINR(cam);
+      document.getElementById('cmYield').textContent = (((yr1Base * 12) / price) * 100).toFixed(2) + '%';
+
+      let base = yr1Base;
+      let html = '';
+      for (let y = 1; y <= 5; y++) {
+        if (y > 1) base = base * (1 + esc);
+        html += `<tr><td><strong>Year ${y}</strong></td><td>${fmtINR(base)}</td><td>${fmtINR(cam)}</td><td><strong>${fmtINR(base + cam)}</strong></td><td>${fmtINR(base * 12)}</td></tr>`;
+      }
+      document.getElementById('cmTableBody').innerHTML = html;
+    }
+    ['cArea','cRentPsf','cCamPsf','cEsc','cPropPrice'].forEach((id) => document.getElementById(id).addEventListener('input', updateCommercial));
+    updateCommercial();
+
+    // --- TAB 2C: Area, FSI & FOIR ---
+    const uSqm = document.getElementById('uSqm');
+    const uSqft = document.getElementById('uSqft');
+    function updateArea(fromSqft = false) {
+      if (fromSqft) uSqm.value = ((parseFloat(uSqft.value) || 0) / 10.76).toFixed(2);
+      else uSqft.value = ((parseFloat(uSqm.value) || 0) * 10.76).toFixed(1);
+      const sqm = parseFloat(uSqm.value) || 0;
+      const sqft = parseFloat(uSqft.value) || 0;
+      const price = parseFloat(document.getElementById('uPrice').value) || 0;
+      const fsi = parseFloat(document.getElementById('uFsi').value) || 0;
+      document.getElementById('uRatePsf').textContent = sqft > 0 ? `${fmtINR(price / sqft)} / sq.ft` : '-';
+      document.getElementById('uGuntha').textContent = `${(sqft / 1089).toFixed(2)} Guntha`;
+      document.getElementById('uAcre').textContent = `${(sqft / 43560).toFixed(3)} Acre`;
+      document.getElementById('uBuiltUp').textContent = `${(sqm * fsi).toFixed(1)} Sq. Mt.`;
+    }
+    uSqm.addEventListener('input', () => updateArea(false));
+    uSqft.addEventListener('input', () => updateArea(true));
+    document.getElementById('uPrice').addEventListener('input', () => updateArea(false));
+    document.getElementById('uFsi').addEventListener('input', () => updateArea(false));
+    updateArea(false);
+
+    function updateFoir() {
+      const inc = Math.max(0, parseFloat(document.getElementById('foirInc').value) || 0);
+      const exist = Math.max(0, parseFloat(document.getElementById('foirExist').value) || 0);
+      const pct = parseFloat(document.getElementById('foirPct').value) || 50;
+      const cap = inc * (pct / 100);
+      const maxEmi = Math.max(0, cap - exist);
+      const r = 8.5 / 1200, n = 240;
+      const approxLoan = maxEmi * ((1 - Math.pow(1 + r, -n)) / r);
+      document.getElementById('foirPctVal').textContent = pct + '%';
+      document.getElementById('foirCapAmt').textContent = fmtINR(cap) + ' / mo';
+      document.getElementById('foirMinus').textContent = '-' + fmtINR(exist) + ' / mo';
+      document.getElementById('foirMaxEmi').textContent = fmtINR(maxEmi);
+      document.getElementById('foirLoanApprox').textContent = fmtINR(approxLoan);
+    }
+    ['foirInc','foirExist','foirPct'].forEach((id) => document.getElementById(id).addEventListener('input', updateFoir));
+    updateFoir();
+
+    // --- TAB 3: Market Cycle + Searchable Docs + Field Notes ---
+    const cycles = {
+      recovery: { tag:'Phase 1 \u00B7 Bottoming Out', title:'Recovery', desc:'High vacancy and low new construction; rents stabilize as excess space slowly absorbs. Disciplined buyers lock value deals early.' },
+      expansion: { tag:'Phase 2 \u00B7 Strongest Growth', title:'Expansion', desc:'Vacancy falls below equilibrium, rents rise steadily, and developers launch new projects. Momentum and infrastructure buzz are highest.' },
+      hypersupply: { tag:'Phase 3 \u00B7 Caution Zone', title:'Hypersupply', desc:'Too many new projects deliver simultaneously; vacancy ticks up and rent growth slows. Compare carpet-area pricing strictly.' },
+      recession: { tag:'Phase 4 \u00B7 Buyer Negotiation', title:'Recession', desc:'Oversupply meets softer demand or higher interest rates; rents flatten or fall until construction slows. Cash buyers hold leverage.' }
+    };
+    document.querySelectorAll('.cycle-btn').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('.cycle-btn').forEach((x) => x.classList.remove('selected'));
+        b.classList.add('selected');
+        const c = cycles[b.dataset.cycle];
+        document.getElementById('cycTag').textContent = c.tag;
+        document.getElementById('cycTitle').textContent = c.title;
+        document.getElementById('cycDesc').textContent = c.desc;
+      });
+    });
+
+    const notesEl = document.getElementById('fieldNotes');
+    notesEl.value = store.get('fieldNotes', '');
+    notesEl.addEventListener('input', () => store.set('fieldNotes', notesEl.value));
+
+    const refs = [
+      ['7/12 Extract (Satbara)', 'Land Record', 'Proves land ownership, size, NA vs agricultural status & loans.'],
+      ['Index II', 'Registration', 'Official summary receipt showing buyer, seller, area (Sq. Mt.), date & price.'],
+      ['Sale Deed', 'Ownership', 'Master registered contract transferring ownership forever.'],
+      ['Agreement for Sale', 'Pre-OC Legal', 'Mandatory before promoter takes more than 10% advance (Sec. 13).'],
+      ['IOD', 'Approval', 'Intimation of Disapproval — checklist of NOCs before digging (NOT a CC!).'],
+      ['CC (Commencement Cert.)', 'Approval', 'Legal green light to start building up to approved floor count.'],
+      ['OC (Occupancy Cert.)', 'Completion', 'Final safety pass proving building matches approved plans. Mandatory for safe possession & loans.'],
+      ['EC (Encumbrance Cert.)', 'Due Diligence', 'Confirms property is free from hidden mortgages or court claims.'],
+      ['CIDCO Transfer NOC', 'Navi Mumbai', 'No Objection Certificate clearing dues for leasehold flat/plot resales.'],
+      ['Form A & B / Form C', 'MahaRERA', 'Promoter project registration application (A+B) and certificate (C).'],
+      ['Form G / Form H', 'MahaRERA', 'Agent registration application (\u20B910k, valid 5 yrs) & certificate (H).'],
+      ['Form J / Form K', 'MahaRERA', 'Agent renewal application 60 days prior (J) and renewed certificate (K).'],
+      ['Form 6 (HPR)', 'MahaRERA', 'Half-Yearly Progress Report filed by Oct 20 & Apr 20.'],
+      ['DLP (5 Years)', 'Non-Negotiable', 'Builder must fix structural defects/leaks free within 30 days for 5 yrs post-OC.'],
+      ['Conveyance / Deemed', 'CHS Society', 'Land title transferred to society within 90 days of OC; else apply to DDR for Deemed Conveyance.'],
+      ['PMLA 2002', 'Compliance', 'Agents > \u20B920L turnover must keep 5-yr KYC; flags \u20B910L cash & \u20B950L property deals.']
+    ];
+    function renderRefs(q = '') {
+      const term = q.trim().toLowerCase();
+      const filtered = refs.filter((r) => r.join(' ').toLowerCase().includes(term));
+      document.getElementById('refTableBody').innerHTML = filtered.map((r) =>
+        `<tr><td><strong>${escHtml(r[0])}</strong></td><td>${escHtml(r[1])}</td><td>${escHtml(r[2])}</td></tr>`).join('') ||
+        `<tr><td colspan="3" style="text-align:center; color:var(--ink-muted);">No matching items.</td></tr>`;
+    }
+    document.getElementById('refSearch').addEventListener('input', (e) => renderRefs(e.target.value));
+    renderRefs();
+
+    // --- TAB 4: Scripts, Objections & Voice Gym ---
+    function renderScripts() {
+      const me = document.getElementById('scName').value.trim() || 'Prince';
+      const area = document.getElementById('scArea').value.trim() || 'Kamothe';
+      const client = document.getElementById('scClient').value.trim() || 'Sir/Ma\'am';
+      const list = [
+        { title:'Script 1: Warm Follow-Up (Past Rent Agreement Contact)', body:`"Hi ${client}, this is ${me} from ${area}. We recently helped with your Leave and License agreement for your flat. I'm just checking in to make sure everything settled smoothly and you received your registered copy fine. Also, if you or anyone in your family is planning to buy, sell, or rent a flat\u2014or needs quick help with a rent agreement, CIDCO NOC, or registration\u2014please keep my number handy. Happy to help anytime!"` },
+        { title:'Script 2: Cold Call to a Property Owner (Listing Lead)', body:`"Hello ${client}, good morning. My name is ${me}, and I work with real estate and property registrations in ${area}. I noticed your flat is available for rent/sale. Is it still on the market? [Pause] Great. I keep an active list of verified clients looking near the station. If you're open to working together, could I quickly confirm the RERA carpet area, expected rent/price, and parking? I also handle complete online Leave & License registration."` },
+        { title:'Script 3: 5 Calm Buyer Qualification Questions', body:`"Before showing random flats: (1) Which 2\u20133 sectors or stations work best for your commute? (2) Ready-to-move resale or under-construction MahaRERA? (3) Does your budget include Stamp Duty, Registration & GST? (4) Self-funded or home loan (pre-approved)? (5) When would you ideally like to finalize?"` }
+      ];
+      const box = document.getElementById('scriptsList');
+      box.innerHTML = list.map((s, i) => `
+        <div class="script-box">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:0.75rem; flex-wrap:wrap;">
+            <strong style="font-size:0.82rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--brass);">${escHtml(s.title)}</strong>
+            <button type="button" class="btn-xs" style="color:var(--ink);" data-cp="${i}">Copy Script</button>
+          </div>
+          <p>${escHtml(s.body)}</p>
+        </div>`).join('');
+      box.querySelectorAll('[data-cp]').forEach((b) => {
+        b.addEventListener('click', async () => {
+          try { await navigator.clipboard.writeText(list[b.dataset.cp].body); b.textContent = 'Copied!'; setTimeout(() => b.textContent = 'Copy Script', 1500); } catch {}
+        });
+      });
+    }
+    ['scName','scArea','scClient'].forEach((id) => document.getElementById(id).addEventListener('input', renderScripts));
+    renderScripts();
+
+    const objections = [
+      ['"Your brokerage / service fee is too high."', 'Show me why you\'re worth paying.', '"I completely understand. Our fee covers verification of Index II, OC, and MahaRERA details, fair negotiation, and smooth registered paperwork so you avoid expensive legal surprises later."'],
+      ['"Why pay Stamp Duty & Registration?"', 'I didn\'t budget for extra charges.', '"Those charges go 100% to the Maharashtra government to legally register the property in your name. Let me write down the exact breakdown so there are zero surprises."'],
+      ['"Another broker quoted a cheaper flat."', 'Am I overpaying?', '"Always check RERA Carpet Area\u2014not super built-up\u2014plus OC status, covered parking, and hidden charges. Happy to compare both cost sheets side by side with you."'],
+      ['"I\'ll just do a notarized rent paper."', 'I want to save \u20B92,000.', '"Under Maharashtra law, a notarized rent paper isn\'t legally valid\u2014even for 11 months. A registered Leave & License protects both sides, works as address proof, and covers Police Intimation."'],
+      ['"Send me details on WhatsApp."', 'I\'m busy right now.', '"Absolutely\u2014I\'ll send exact carpet area, total cost sheet, and photos right now. Would tomorrow at 5 PM work for a quick 2-minute call?"'],
+      ['"I\'m just looking\u2014not ready to buy."', 'Don\'t pressure me.', '"No problem at all\u2014smart buyers research first. If you\'d like, I can share one quick monthly update with recent registered prices in your preferred area."']
+    ];
+    document.getElementById('objectionsGrid').innerHTML = objections.map((o) => `
+      <div class="obj-card">
+        <blockquote>${escHtml(o[0])}</blockquote>
+        <button type="button" class="btn-xs" style="align-self:flex-start; color:var(--brass);" onclick="this.parentElement.classList.toggle('revealed'); this.textContent=this.parentElement.classList.contains('revealed')?'Hide Response':'Reveal Response';">Reveal Response</button>
+        <div class="obj-answer"><span class="obj-mean">What they really mean: ${escHtml(o[1])}</span>${escHtml(o[2])}</div>
+      </div>`).join('');
+
+    // Voice Gym Timer
+    let secs = 60, timerId = null, fillers = 0;
+    const renderGym = () => {
+      document.getElementById('gymTimer').textContent = `0${Math.floor(secs/60)}:${String(secs%60).padStart(2,'0')}`;
+      document.getElementById('gymFillers').textContent = String(fillers);
+    };
+    document.getElementById('gymStartBtn').addEventListener('click', () => {
+      if (timerId) { clearInterval(timerId); timerId = null; document.getElementById('gymStartBtn').textContent = 'Resume'; return; }
+      if (secs <= 0) secs = 60;
+      document.getElementById('gymStartBtn').textContent = 'Pause';
+      timerId = setInterval(() => {
+        secs--;
+        if (secs <= 0) { clearInterval(timerId); timerId = null; secs = 0; document.getElementById('gymStartBtn').textContent = 'Start 60s'; }
+        renderGym();
+      }, 1000);
+    });
+    document.getElementById('gymFillerBtn').addEventListener('click', () => { fillers++; renderGym(); });
+    document.getElementById('gymResetBtn').addEventListener('click', () => {
+      if (timerId) { clearInterval(timerId); timerId = null; }
+      secs = 60; fillers = 0; document.getElementById('gymStartBtn').textContent = 'Start 60s'; renderGym();
+    });
+    const commDone = store.get('comm', {});
+    document.querySelectorAll('.comm-chk').forEach((chk) => {
+      chk.checked = Boolean(commDone[chk.dataset.k]);
+      chk.addEventListener('change', () => { commDone[chk.dataset.k] = chk.checked; store.set('comm', commDone); });
+    });
+
+    // --- TAB 5: MahaRERA & Property Math Quiz (20 Qs) ---
+    const quizQs = [
+      { q:'When was the RERA Act fully implemented nationwide in India?', opts:['January 1, 2016','May 1, 2017','July 1, 2018','March 25, 2017'], a:1, exp:'Passed by Parliament on March 25, 2016; fully implemented on May 1, 2017.' },
+      { q:'What percentage of buyer collections must a promoter keep in the dedicated escrow bank account?', opts:['50%','60%','70%','85%'], a:2, exp:'70% goes into the dedicated escrow account for land & construction, withdrawn only via Forms 1, 2, and 3.' },
+      { q:'Mandatory MahaRERA project registration applies when land area exceeds ___ AND units exceed ___:', opts:['250 Sq. Mt. & 4 units','500 Sq. Mt. & 8 units','1,000 Sq. Mt. & 12 units','300 Sq. Mt. & 6 units'], a:1, exp:'Under construction + >500 Sq. Mt. + >8 units + sales/marketing.' },
+      { q:'Which form is used to apply for MahaRERA real estate agent registration?', opts:['Form A','Form C','Form G','Form J'], a:2, exp:'Form G is the agent application (valid 5 years); Form H is the certificate.' },
+      { q:'What is the maximum advance a promoter can take before executing a registered Agreement for Sale?', opts:['5%','10%','15%','20%'], a:1, exp:'Section 13 caps advance payment at 10% before a registered Agreement for Sale.' },
+      { q:'What consent percentage is required from allottees for major changes to approved project plans?', opts:['51%','60%','2/3 (67%)','75%'], a:2, exp:'Section 14 requires written consent of at least two-thirds (67%) of allottees.' },
+      { q:'Within how many days must a promoter form the housing society after 51% allotment?', opts:['30 days','60 days','90 days (3 months)','180 days'], a:2, exp:'Society formation = 90 days of 51% allotment. Conveyance Deed = 90 days of OC.' },
+      { q:'How long is the Defect Liability Period (DLP) from the Occupancy Certificate date?', opts:['2 years','3 years','5 years','10 years'], a:2, exp:'Builders must repair structural defects or leaks free within 30 days for 5 years from OC.' },
+      { q:'What is the penalty for an unregistered agent facilitating a MahaRERA-registered project?', opts:['\u20B91,000/day','\u20B95,000/day','\u20B910,000/day up to 5% of unit cost','Flat \u20B950,000'], a:2, exp:'Under Section 62, penalty is \u20B910,000 per day up to 5% of the unit cost.' },
+      { q:'Where is the final level of appeal against a MahaREAT (Appellate Tribunal) order?', opts:['Conciliation Forum','District Court','The High Court','Municipal Commissioner'], a:2, exp:'Appeals go to MahaREAT within 60 days, and final appeals go to the High Court.' },
+      { q:'Under PMLA 2002, agents above what annual turnover must follow KYC & 5-yr record rules?', opts:['\u20B910 lakh','\u20B920 lakh','\u20B950 lakh','\u20B91 crore'], a:1, exp:'Turnover > \u20B920L triggers PMLA compliance (\u20B910L cash, \u20B950L property thresholds, 5-yr retention).' },
+      { q:'Convert 75 Sq. Mt. (from an Index II document) into Square Feet:', opts:['750 Sq. Ft.','807 Sq. Ft.','825 Sq. Ft.','786 Sq. Ft.'], a:1, exp:'75 \u00D7 10.76 = 807 Sq. Ft.' },
+      { q:'What is the GST on a ready-to-move flat with an Occupancy Certificate (OC)?', opts:['0%','1%','5%','12%'], a:0, exp:'Affordable UC (\u2264\u20B945L) = 1%, normal UC = 5%, ready flat with OC = 0%.' },
+      { q:'On a \u20B965,00,000 purchase, how is 1% TDS (Sec. 194-IA) handled?', opts:['Added on top (\u20B965.65L)','Subtracted from seller (\u20B964.35L to seller, \u20B965k Form 26QB)','Only for commercial shops','Paid by builder'], a:1, exp:'TDS is NEVER added on top — buyer deducts \u20B965,000 from seller payment via Form 26QB.' },
+      { q:'What are the two mandatory deadlines for filing Form 6 (HPR)?', opts:['Jan 15 & Jul 15','Mar 31 & Sep 30','Oct 20 & Apr 20','Dec 31 & Jun 30'], a:2, exp:'Half-Yearly Progress Report is due October 20 (Apr\u2013Sep) and April 20 (Oct\u2013Mar).' },
+      { q:'What is the formula for DSCR (Debt Service Coverage Ratio)?', opts:['EMI \u00F7 NOI','NOI \u00F7 Annual Debt Service','Rent \u00F7 Price','Loan \u00F7 Value'], a:1, exp:'Commercial lenders generally require DSCR \u2265 1.20x.' },
+      { q:'In the 4-Phase Market Cycle, high vacancy and stabilizing rents describe which phase?', opts:['Recovery','Expansion','Hypersupply','Peak'], a:0, exp:'Recovery is Phase 1 where excess space absorbs before expansion begins.' },
+      { q:'If a builder delays transferring land title to an older society, what remedy exists?', opts:['IOD','Deemed Conveyance via DDR','Form G','12 Direct'], a:1, exp:'Societies can apply to the District Deputy Registrar (DDR) for Deemed Conveyance.' },
+      { q:'Which valuation approach equals Land Value + Construction Cost \u2212 Depreciation?', opts:['Sales Comparison','Income Capitalization','Cost Approach','FOIR'], a:2, exp:'Used for new developments, schools, hospitals, or unique properties.' },
+      { q:'Which ratio checks if all monthly EMIs stay within 40%\u201350% of take-home income?', opts:['LTV','Cap Rate','FOIR','DHC'], a:2, exp:'FOIR = Fixed Obligation to Income Ratio.' }
+    ];
+    let qPos = 0, qScore = 0, qAnswered = false;
+    const savedBest = store.get('quizBest', null);
+    function updateQuizBadges() {
+      const b = store.get('quizBest', null);
+      if (b !== null) {
+        document.getElementById('quizBestBadge').textContent = `Best: ${b} / ${quizQs.length}`;
+        document.getElementById('statQuiz').textContent = `${b} / ${quizQs.length}`;
+      }
+    }
+    updateQuizBadges();
+
+    function renderQuiz() {
+      const area = document.getElementById('quizArea');
+      if (qPos >= quizQs.length) {
+        const prev = store.get('quizBest', 0);
+        if (qScore > prev) store.set('quizBest', qScore);
+        updateQuizBadges();
+        document.getElementById('quizBar').style.width = '100%';
+        area.innerHTML = `
+          <span class="eyebrow">Quiz Complete</span>
+          <h3 class="quiz-q">You scored ${qScore} / ${quizQs.length} (${Math.round((qScore/quizQs.length)*100)}%)</h3>
+          <p style="color:var(--ink-secondary); margin-bottom:1.25rem;">${qScore >= 17 ? 'Strong mastery! You are well prepared for MahaRERA & client math.' : 'Solid practice — retry to lock every formula and form number into memory.'}</p>
+          <button type="button" class="btn btn-dark" id="quizRetryBtn">Retry All 20 Questions</button>`;
+        document.getElementById('quizRetryBtn').addEventListener('click', () => { qPos = 0; qScore = 0; qAnswered = false; renderQuiz(); });
+        return;
+      }
+      const item = quizQs[qPos];
+      document.getElementById('quizBar').style.width = `${((qPos) / quizQs.length) * 100}%`;
+      area.innerHTML = `
+        <span class="eyebrow">Question ${qPos + 1} of ${quizQs.length}</span>
+        <div class="quiz-q">${escHtml(item.q)}</div>
+        <div class="quiz-options">${item.opts.map((o, idx) => `<button type="button" class="quiz-opt" data-opt="${idx}">${escHtml(o)}</button>`).join('')}</div>
+        <div class="quiz-feedback" id="qFb"></div>
+        <div style="margin-top:1.1rem;"><button type="button" class="btn btn-dark" id="qNextBtn" style="display:none;">${qPos === quizQs.length - 1 ? 'See Final Score' : 'Next Question \u2192'}</button></div>`;
+      area.querySelectorAll('.quiz-opt').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (qAnswered) return;
+          qAnswered = true;
+          const pick = Number(btn.dataset.opt);
+          const ok = pick === item.a;
+          if (ok) qScore++;
+          area.querySelectorAll('.quiz-opt').forEach((b, i) => {
+            b.disabled = true;
+            if (i === item.a) b.classList.add('correct');
+            else if (i === pick) b.classList.add('wrong');
+          });
+          const fb = document.getElementById('qFb');
+          fb.innerHTML = `<strong>${ok ? 'Correct!' : 'Not quite.'}</strong> ${escHtml(item.exp)}`;
+          fb.classList.add('show');
+          document.getElementById('qNextBtn').style.display = 'inline-flex';
+        });
+      });
+      document.getElementById('qNextBtn').addEventListener('click', () => { qPos++; qAnswered = false; renderQuiz(); });
+    }
+    renderQuiz();
+
+    // --- TAB 6: Flashcards (24 Terms) ---
+    const allCards = [
+      ['Allottee','MahaRERA','First buyer of an under-construction unit directly from the promoter (Section 2(d)).'],
+      ['CAM','Commercial','Common Area Maintenance — monthly fee per sq.ft. for security, lifts, cleaning & generator.'],
+      ['RERA Carpet Area','Measurement','Net usable floor inside walls + internal partition walls; excludes outer walls & balconies.'],
+      ['CC','Approval','Commencement Certificate — legal permit allowing construction up to approved floors.'],
+      ['CIDCO','Navi Mumbai','City and Industrial Development Corporation — planning authority for Navi Mumbai leasehold nodes.'],
+      ['Conveyance Deed','Society','Legal deed transferring land & building title from builder to society (within 90 days of OC).'],
+      ['Deemed Conveyance','Society','Legal title obtained via District Deputy Registrar (DDR) if builder refuses or delays.'],
+      ['DLP','MahaRERA','Defect Liability Period — 5-year structural warranty starting from OC date.'],
+      ['EC','Due Diligence','Encumbrance Certificate — confirms property is free from hidden loans or legal claims.'],
+      ['FOIR','Home Loan','Fixed Obligation to Income Ratio — max % of monthly income allowed for all EMIs (40%\u201350%).'],
+      ['FSI','Land & Dev','Floor Space Index = Total Allowed Built-Up Area \u00F7 Total Plot Area.'],
+      ['GCI','Business','Gross Commission Income — total brokerage revenue before subtracting expenses.'],
+      ['HPR (Form 6)','MahaRERA','Half-Yearly Progress Report filed by registered agents (Oct 20 & Apr 20).'],
+      ['IOD','Approval','Intimation of Disapproval — checklist of NOCs needed BEFORE getting a CC.'],
+      ['Leave & License','Registration','Registered Maharashtra rent agreement giving fixed-term stay without tenancy rights.'],
+      ['LTV','Home Loan','Loan-to-Value — maximum % of property value a bank agrees to lend (often 75%\u201380%).'],
+      ['MahaREAT','Appeals','Maharashtra Real Estate Appellate Tribunal — appeals filed within 60 days.'],
+      ['OC','Completion','Occupancy Certificate — proves building matches approved plans & is safe to occupy.'],
+      ['PMLA','Compliance','Prevention of Money Laundering Act — KYC & 5-yr records for agents > \u20B920L turnover.'],
+      ['SOI','Networking','Sphere of Influence — everyone who already knows & trusts you (warm circle).'],
+      ['TDS (194-IA)','Tax Math','1% tax deducted from seller\'s payment on properties > \u20B950L (Form 26QB).'],
+      ['Cap Rate','Investment','NOI \u00F7 Property Price — measures unleveraged annual return.'],
+      ['DSCR','Investment','NOI \u00F7 Annual Debt Service — lenders typically want \u2265 1.20x for commercial loans.'],
+      ['BTCF','Cash Flow','Before-Tax Cash Flow = NOI \u2212 Annual Debt Service (EMI \u00D7 12).']
+    ];
+    let mastered = store.get('mastered', {});
+    let fcFilter = 'all';
+    let deck = [...allCards];
+    let fcIdx = 0;
+
+    function applyFcFilter(resetIdx = true, keepFlipped = false) {
+      deck = allCards.filter((c) => fcFilter === 'all' || (fcFilter === 'done' ? mastered[c[0]] : !mastered[c[0]]));
+      if (resetIdx) fcIdx = 0;
+      if (fcIdx >= deck.length) fcIdx = Math.max(0, deck.length - 1);
+      renderCard(keepFlipped);
+    }
+    function renderCard(keepFlipped = false) {
+      const mCount = allCards.filter((c) => mastered[c[0]]).length;
+      document.getElementById('fcProgressBadge').textContent = `${mCount} / ${allCards.length} Mastered`;
+      document.getElementById('statCards').textContent = `${mCount} / ${allCards.length}`;
+      const cardEl = document.getElementById('flashcard');
+      if (!keepFlipped) cardEl.classList.remove('flipped');
+      if (!deck.length) {
+        document.getElementById('fcCategory').textContent = 'Empty Filter';
+        document.getElementById('fcTerm').textContent = fcFilter === 'done' ? 'None mastered yet' : 'All mastered!';
+        document.getElementById('fcTermBack').textContent = 'Done';
+        document.getElementById('fcDef').textContent = 'Switch filter to review all 24 cards.';
+        document.getElementById('fcCount').textContent = '0 cards';
+        return;
+      }
+      const c = deck[fcIdx];
+      document.getElementById('fcCategory').textContent = c[1] + (mastered[c[0]] ? ' \u00B7 Mastered' : '');
+      document.getElementById('fcTerm').textContent = c[0];
+      document.getElementById('fcTermBack').textContent = c[0];
+      document.getElementById('fcDef').textContent = c[2];
+      document.getElementById('fcMasterBtn').textContent = mastered[c[0]] ? 'Unmark Mastered' : 'Mark as Mastered';
+      document.getElementById('fcCount').textContent = `Card ${fcIdx + 1} of ${deck.length}`;
+    }
+    const fcEl = document.getElementById('flashcard');
+    fcEl.addEventListener('click', () => fcEl.classList.toggle('flipped'));
+    fcEl.addEventListener('keydown', (e) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); fcEl.classList.toggle('flipped'); } });
+    document.getElementById('fcPrevBtn').addEventListener('click', () => { if (!deck.length) return; fcIdx = (fcIdx - 1 + deck.length) % deck.length; renderCard(); });
+    document.getElementById('fcNextBtn').addEventListener('click', () => { if (!deck.length) return; fcIdx = (fcIdx + 1) % deck.length; renderCard(); });
+    document.getElementById('fcMasterBtn').addEventListener('click', () => {
+      if (!deck.length) return;
+      const term = deck[fcIdx][0];
+      mastered[term] = !mastered[term];
+      store.set('mastered', mastered);
+      const keepFlip = fcFilter === 'all' && fcEl.classList.contains('flipped');
+      applyFcFilter(false, keepFlip);
+    });
+    document.getElementById('fcShuffleBtn').addEventListener('click', () => {
+      for (let i = deck.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [deck[i], deck[j]] = [deck[j], deck[i]]; }
+      fcIdx = 0; renderCard();
+    });
+    document.querySelectorAll('[data-fcfilter]').forEach((b) => {
+      b.addEventListener('click', () => {
+        document.querySelectorAll('[data-fcfilter]').forEach((x) => x.classList.remove('active'));
+        b.classList.add('active');
+        fcFilter = b.dataset.fcfilter;
+        applyFcFilter(true);
+      });
+    });
+    renderCard();
+  </script>
+</body>
+</html>
